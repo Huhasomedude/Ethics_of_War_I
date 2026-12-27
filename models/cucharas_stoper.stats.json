@@ -1,0 +1,158 @@
+{
+  "triangles": 34246,
+  "trianglesByPart": {
+    "receiver": 3852,
+    "sight_rear": 324,
+    "barrel": 1640,
+    "shroud": 3940,
+    "tube": 1272,
+    "front_head": 1820,
+    "bolt_r": 1516,
+    "bolt_l": 1516,
+    "sight_front": 216,
+    "pump": 3912,
+    "trigger_guard": 136,
+    "trigger": 156,
+    "grip": 4800,
+    "stock": 2568,
+    "cheek": 2076,
+    "carrier": 216,
+    "shell_01": 1136,
+    "shell_02": 1136,
+    "shell_03": 1136,
+    "plate": 878
+  },
+  "lengthM": 1.0388,
+  "heightM": 0.242,
+  "widthM": 0.093,
+  "textureSize": 1024,
+  "texelsPerMetre": 853,
+  "atlasCoverage": 0.477,
+  "nodes": [
+    "receiver",
+    "sight_rear",
+    "barrel",
+    "shroud",
+    "tube",
+    "front_head",
+    "bolt_r",
+    "bolt_l",
+    "sight_front",
+    "pump",
+    "trigger_guard",
+    "trigger",
+    "grip",
+    "stock",
+    "cheek",
+    "carrier",
+    "shell_01",
+    "shell_02",
+    "shell_03",
+    "plate"
+  ],
+  "sockets": [
+    {
+      "name": "socket_grip_r",
+      "parent": "S12Stoper",
+      "babylon": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "socket_grip_l",
+      "parent": "pump",
+      "babylon": [
+        -0.0,
+        -0.006,
+        0.384
+      ]
+    },
+    {
+      "name": "socket_muzzle",
+      "parent": "S12Stoper",
+      "babylon": [
+        -0.0,
+        0.096,
+        0.701
+      ]
+    },
+    {
+      "name": "socket_eject",
+      "parent": "S12Stoper",
+      "babylon": [
+        0.027,
+        0.093,
+        0.095
+      ]
+    },
+    {
+      "name": "socket_magwell",
+      "parent": "S12Stoper",
+      "babylon": [
+        -0.0,
+        -0.001,
+        0.13
+      ]
+    },
+    {
+      "name": "socket_sight_rear",
+      "parent": "S12Stoper",
+      "babylon": [
+        -0.0,
+        0.1405,
+        -0.002
+      ]
+    },
+    {
+      "name": "socket_sight_front",
+      "parent": "S12Stoper",
+      "babylon": [
+        -0.0,
+        0.143,
+        0.583
+      ]
+    },
+    {
+      "name": "socket_trigger",
+      "parent": "S12Stoper",
+      "babylon": [
+        -0.0,
+        0.0,
+        0.049
+      ]
+    },
+    {
+      "name": "socket_stock",
+      "parent": "S12Stoper",
+      "babylon": [
+        -0.0,
+        0.032,
+        -0.338
+      ]
+    },
+    {
+      "name": "socket_shell_grab",
+      "parent": "S12Stoper",
+      "babylon": [
+        0.0372,
+        -0.027,
+        0.104
+      ]
+    }
+  ],
+  "clips": {
+    "S12_Pump": {
+      "seconds": 0.733,
+      "travelM": 0.085
+    },
+    "S12_Trigger": {
+      "seconds": 0.333
+    }
+  },
+  "sideDaylightGapsMmAtF285": [
+    18.5,
+    16.7
+  ]
+}

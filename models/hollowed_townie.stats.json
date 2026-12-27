@@ -1,0 +1,57 @@
+{
+  "meshes": 3,
+  "vertices": 15856,
+  "triangles": 21612,
+  "height_m": 1.634,
+  "bones": 25,
+  "clips": {
+    "Townie_Idle": {
+      "seconds": 4.0,
+      "loop": true,
+      "ground_speed_mps": 0.0,
+      "ik_shortfall_mm": 0.0
+    },
+    "Townie_Shamble": {
+      "seconds": 1.0,
+      "loop": true,
+      "ground_speed_mps": 1.0,
+      "ik_shortfall_mm": 1.8
+    },
+    "Townie_Pursue": {
+      "seconds": 0.733,
+      "loop": true,
+      "ground_speed_mps": 2.7,
+      "ik_shortfall_mm": 0.0
+    },
+    "Townie_Detect": {
+      "seconds": 0.6,
+      "loop": false,
+      "ground_speed_mps": 0.0,
+      "ik_shortfall_mm": 0.0
+    },
+    "Townie_Investigate": {
+      "seconds": 3.2,
+      "loop": true,
+      "ground_speed_mps": 0.0,
+      "ik_shortfall_mm": 0.0
+    },
+    "Townie_Attack": {
+      "seconds": 1.933,
+      "loop": false,
+      "ground_speed_mps": 0.0,
+      "ik_shortfall_mm": 0.0
+    },
+    "Townie_Hurt": {
+      "seconds": 0.333,
+      "loop": false,
+      "ground_speed_mps": 0.0,
+      "ik_shortfall_mm": 0.0
+    },
+    "Townie_Death": {
+      "seconds": 1.4,
+      "loop": false,
+      "ground_speed_mps": 0.0,
+      "ik_shortfall_mm": 0.0
+    }
+  }
+}

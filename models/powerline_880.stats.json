@@ -1,0 +1,10 @@
+{
+  "meshes": 6,
+  "vertices": 10466,
+  "triangles": 19774,
+  "dimensions_m": {
+    "width": 0.0883,
+    "length": 1.014,
+    "height": 0.2119
+  }
+}

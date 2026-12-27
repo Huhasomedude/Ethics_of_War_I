@@ -1,0 +1,142 @@
+{
+  "meshes": 4,
+  "vertices": 4960,
+  "triangles": 8968,
+  "chassis": "Silicon Carbide (SiC) Digital Person Chassis",
+  "bones": 41,
+  "clips": {
+    "Hands_Idle": {
+      "seconds": 4.0,
+      "loop": true
+    },
+    "Hands_Fire": {
+      "seconds": 0.4,
+      "loop": false
+    },
+    "Hands_Reload": {
+      "seconds": 1.9,
+      "loop": false
+    },
+    "Hands_Draw": {
+      "seconds": 0.5,
+      "loop": false
+    },
+    "Pose_Grip": {
+      "seconds": 0.033,
+      "loop": false
+    },
+    "Pose_RifleGrip": {
+      "seconds": 0.033,
+      "loop": false
+    },
+    "Pose_TriggerPull": {
+      "seconds": 0.033,
+      "loop": false
+    },
+    "Pose_MagazineHold": {
+      "seconds": 0.033,
+      "loop": false
+    }
+  },
+  "grip_curl_deg": {
+    "R": {
+      "Index": [
+        24,
+        58,
+        26
+      ],
+      "Middle": [
+        66.0,
+        104.0,
+        36.0
+      ],
+      "Ring": [
+        56.0,
+        104.0,
+        36.0
+      ],
+      "Pinky": [
+        16.0,
+        104.0,
+        28.0
+      ]
+    },
+    "L": {
+      "Index": [
+        0,
+        40.0,
+        0
+      ],
+      "Middle": [
+        24.0,
+        70.0,
+        62.0
+      ],
+      "Ring": [
+        50.0,
+        46.0,
+        56.0
+      ],
+      "Pinky": [
+        60.0,
+        68.0,
+        50.0
+      ]
+    }
+  },
+  "hand_in_weapon_space": {
+    "R": [
+      [
+        0.0,
+        -0.37461,
+        -0.92718,
+        0.01395
+      ],
+      [
+        0.28,
+        -0.8901,
+        0.35962,
+        0.11898
+      ],
+      [
+        -0.96,
+        -0.25961,
+        0.10489,
+        -0.02726
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "L": [
+      [
+        2e-05,
+        0.06976,
+        0.99757,
+        0.02546
+      ],
+      [
+        0.06523,
+        -0.99544,
+        0.06961,
+        0.13384
+      ],
+      [
+        0.99788,
+        0.06507,
+        -0.00455,
+        -0.09304
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "notes": "Hard-surface SiC ceramic plates + titanium clevis hinges + dorsal telemetry strips. hand_in_weapon_space: 4x4 (Blender axes) of each wrist relative to pistol origin for VR inverse drive."
+}
